@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <!-- FA -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <title>To-do-List</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="heading">
+        <h1 class="text-heading">Todo List</h1>
+      </div>
+      <div class="addToDoList">
+        <input
+          class="input-add"
+          id="input-todo"
+          type="text"
+          placeholder="add to todo..."
+        />
+        <input
+          class="date-add"
+          type="date"
+          id="input-date"
+          placeholder="add to todo..."
+        />
+        <button class="submit" id="add-todo-btn">add todo</button>
+      </div>
+      <div class="container-btn">
+        <button class="filter-btn" id="filterBtn">Filter</button>
+        <button class="delete-btn" id="deleteBtn" onclick="deleteTodo()">
+          Delete Todo
+        </button>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Due Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="todoList">
+            <tr class="empty-row">
+              <td colspan="4">No task found</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <script src="/js/script.js"></script>
+  </body>
+</html>
